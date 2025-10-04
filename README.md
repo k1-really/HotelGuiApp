@@ -1,9 +1,8 @@
-<<<<<<< HEAD
 # HotelApp
 Project for admins of hotel. Made using Java, PostgreSQL, Hibernate, JavaFX. There is an opportunity to add person, maid, schedule etc. to database. Opportunity to update and delete entities. Created JavaFX GUI 
 for making admins work easier. Also there is an opportunity to search by fields, which are the names of columns. 
 Here I use MVC pattern, where: 
-- Models are my entities, where I describe their parameters.
+- Models are my entities, where I describe their parameters (database fields).
 - Views are my .fxml files which are responsible for GUI.
 - Controllers are classes where I switch scenes and making managing stuff.
 
@@ -16,7 +15,11 @@ Here I use MVC pattern, where:
 
 ## Database scheme looks like
 ![image](https://github.com/Ki-Really/HotelGuiApp/assets/133647432/29b2273c-44a4-44d4-b1e3-45f593a8ae7f)
-=======
-# HotelGuiApp
-Hotel app for admins, which can create different entities to database and manage them. JavaFX, Hibernate, Java, PostgreSQL.
->>>>>>> 6e5b1dafd41ecfeac89132bb999da6fa7a1f6da9
+
+- Table guest– guest data (passport, address, etc.). 
+- Table address – address data.
+- Table passport – passport data.
+- Table room – room data.
+- Table maid – maid data (address, name, surname, patronymic).
+- Table schedule – schedule of cleaning (for each maid).
+- Table service – additional service for guests (spa, swimming pool, PS4 etc.).
